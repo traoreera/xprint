@@ -1,0 +1,10 @@
+version: "1"
+project: xprint
+description: "Gabarits d'impression des pièces commerciales"
+
+maintainers:
+  - name: traoreera
+    github: traoreera
+    role: Lead Maintainer
+
+contributors: []
