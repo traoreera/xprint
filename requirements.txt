@@ -1,0 +1,1 @@
+# xcore fournit déjà fastapi, pydantic, pyyaml et apscheduler.
